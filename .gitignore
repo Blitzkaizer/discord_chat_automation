@@ -1,0 +1,29 @@
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Sensitive Configuration & API Keys (DO NOT PUBLISH)
+config.json
+client_secret.json
+youtube_credentials.json
+
+# Large Compiled Videos & Assets
+assets/main_video.mp4
+assets/shorts_video.mp4
+assets/temp/
+
+# Execution Logs
+*.log
+automation.log
+
+# Python Cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
