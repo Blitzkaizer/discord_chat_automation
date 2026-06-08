@@ -78,6 +78,8 @@ class DiscordRenderer:
             return (46, 204, 113, 255)   # Green
         elif "girl" in r:
             return (233, 30, 99, 255)    # Fuchsia/Pink
+        elif "politician" in r:
+            return (230, 126, 34, 255)   # Orange/Gold
         else:
             return (242, 243, 245, 255)  # White/Light Gray
 
